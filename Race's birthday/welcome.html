@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<body style="background:#fff0f5;text-align:center;font-family:sans-serif;padding:40px;">
+
+<h2>Tap to start 💖</h2>
+<button onclick="start()">Start</button>
+
+<audio id="music" loop>
+<source src="music.mp3">
+</audio>
+
+<div id="content" style="display:none;">
+
+<h1>Happiest birthday to my favorite person 🎂💗</h1>
+
+<p>
+I don't even know where to start cause words can't even be enough...<br><br>
+Thank u for being my person, for loving me , for treating me this way 💖<br><br>
+You make my life better just by being in it...<br><br>
+I promise to always be by ur side, to support ur dreams and love u through everything 🤍<br><br>
+I can't wait to continue making memories with you 💞<br><br>
+I love u my ezu 💗💗
+</p>
+
+<button onclick="next()">Next ➡️</button>
+
+</div>
+
+<script>
+function start(){
+  document.getElementById("music").play();
+  document.getElementById("content").style.display="block";
+}
+
+function next(){
+  window.location="gifts.html"
+}
+</script>
+
+</body>
+</html>
